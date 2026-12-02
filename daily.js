@@ -1,2 +1,2 @@
 /* 美术台 · 每日数据（由 daily_update.py 生成，勿手改） */
-window.DAILY_DATA = {"date": "2026-12-01", "updateTime": "2026-12-01 20:11", "updateTs": 1796127072, "prompt": {"tag": "审美提升", "title": "看 10 张图，各写一句好在哪", "detail": "问三个问题：视线先落在哪、为什么被吸引、用了什么对比。"}};
+window.DAILY_DATA = {"date": "2026-12-03", "updateTime": "2026-12-03 02:19", "updateTs": 1796235573, "prompt": {"tag": "动态速写", "title": "30 秒 × 10 张，只画动态线", "detail": "不看细节，一笔概括人物运动趋势，画完挑出最有动感的一张。"}};
