@@ -1,2 +1,2 @@
 /* 美术台 · 每日数据（由 daily_update.py 生成，勿手改） */
-window.DAILY_DATA = {"date": "2026-12-19", "updateTime": "2026-12-19 10:38", "updateTs": 1797647924, "prompt": {"tag": "手专项", "title": "自己的左手，3 个角度", "detail": "手掌看成盒子、四指看成圆柱，先画剪影判断好不好看，再填结构。"}};
+window.DAILY_DATA = {"date": "2026-12-20", "updateTime": "2026-12-20 10:01", "updateTs": 1797732079, "prompt": {"tag": "色彩练习", "title": "同一静物换暖调画一张", "detail": "限定 3 色：1 主色 + 2 邻近色，收尾用 1 个点缀色，面积不超过 10%。"}};
