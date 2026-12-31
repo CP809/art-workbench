@@ -1,2 +1,2 @@
 /* 美术台 · 每日数据（由 daily_update.py 生成，勿手改） */
-window.DAILY_DATA = {"date": "2026-12-30", "updateTime": "2026-12-30 11:43", "updateTs": 1798602210, "prompt": {"tag": "布料褶皱", "title": "搭在椅背上的外套", "detail": "先标出受力点和支撑点，再画 3 组大褶皱 + 2 组小褶皱，其余省略。"}};
+window.DAILY_DATA = {"date": "2026-12-31", "updateTime": "2026-12-31 11:45", "updateTs": 1798688729, "prompt": {"tag": "手专项", "title": "自己的左手，3 个角度", "detail": "手掌看成盒子、四指看成圆柱，先画剪影判断好不好看，再填结构。"}};
